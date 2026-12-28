@@ -111,6 +111,12 @@ echo = {
 
 ---
 
+## 🏆 Boot.dev Achievement
+
+**Milestone: Platinum** — Completed 120 exercises · Dec 23, 2026.
+
+---
+
 ## 🤝 Open To
 
 <div align="center">
