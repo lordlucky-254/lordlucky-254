@@ -56,7 +56,7 @@
 echo = {
     "alias": "The Echo in the Weights",
     "location": "Nairobi ↔ Cloud | Karatina University",
-    "languages": ["Python", "SQL", "HTML", "Shell"],
+    "languages": ["Python", "C", "SQL", "HTML", "Shell"],
     "data": ["Pandas", "NumPy", "Matplotlib", "Seaborn", "Plotly"],
     "ml_ai": ["scikit-learn", "PyTorch", "Transformers", "LangChain", "Streamlit"],
     "vision": ["OpenCV", "YOLO"],
@@ -101,6 +101,7 @@ echo = {
 
 ```text
 [✓] Python + Data Analysis fundamentals
+[✓] C programming language fundamentals
 [→] SQL + Data Visualization and dashboards
 [→] Building Streamlit and machine-learning projects
 [ ] Deploy production-style ML and AI applications
