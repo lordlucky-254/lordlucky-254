@@ -123,6 +123,17 @@ print(LuckyVincent.mission)
 
 ---
 
+## 📚 Course Achievements
+
+Completed courses:
+- Auditing Expenses with Claude
+- Introduction to Claude
+- Working with Claude Skills
+- Intermediate SQL
+- Introduction to SQL
+
+---
+
 ## 🏆 Boot.dev Achievement
 
 **Milestone: Platinum** — Completed 120 exercises · Dec 23, 2026.
