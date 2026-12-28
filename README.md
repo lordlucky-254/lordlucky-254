@@ -50,20 +50,32 @@
 
 ---
 
-## 🧰 Arsenal
+## 🧰 **THE ARSENAL**
+
+<div align="center">
+
+> **A precision-built toolkit for turning messy data into signal.**
+
+| **CORE** | **DATA** | **INTELLIGENCE** | **BUILD** | **DEFENSE** |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) | ![Security](https://img.shields.io/badge/Defensive_Security-111827?style=for-the-badge&logo=kalilinux&logoColor=white) |
+| ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black) | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white) | ![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-2ea44f?style=for-the-badge&logo=hackthebox&logoColor=white) |
+| ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) | ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white) | ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) | ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) | ![Monitoring](https://img.shields.io/badge/Attack_Surface-0A66C2?style=for-the-badge&logo=target&logoColor=white) |
+
+</div>
 
 ```python
-echo = {
-    "alias": "The Echo in the Weights",
-    "location": "Nairobi ↔ Cloud | Karatina University",
-    "languages": ["Python", "C", "SQL", "HTML", "Shell"],
-    "data": ["Pandas", "NumPy", "Matplotlib", "Seaborn", "Plotly"],
-    "ml_ai": ["scikit-learn", "PyTorch", "Transformers", "LangChain", "Streamlit"],
-    "vision": ["OpenCV", "YOLO"],
-    "security": ["Ethical hacking", "Attack surface monitoring", "CTF methodology"],
-    "motto": "Never trust a model that hasn't been questioned.",
-    "curiosity": "100%"
-}
+class LuckyVincent:
+    identity = "The Echo in the Weights"
+    base = "Nairobi ↔ Karatina University ↔ Cloud"
+    stack = ["Python", "C", "SQL", "Pandas", "PyTorch", "LangChain"]
+    mission = "Turn raw signals into intelligence that works"
+
+    # The rule above the model.
+    motto = "Never trust a model that hasn't been questioned."
+
+# 🚀 Status: always building, always learning
+print(LuckyVincent.mission)
 ```
 
 ---
