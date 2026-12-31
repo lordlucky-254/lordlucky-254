@@ -158,7 +158,7 @@ Completed courses:
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/lordlucky-254)
 
-LinkedIn • X • Kaggle • Hugging Face • Email — add verified links here.
+[![Email](https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vkihunyu@gmail.com)
 
 </div>
 
