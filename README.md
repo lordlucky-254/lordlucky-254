@@ -1,6 +1,6 @@
 <div align="center">
 
-# lucky vincent — `@lordlucky-254`
+# Vincent Kihunyu — `@lordlucky-254`
 
 ### **Front: CS Student. • Behind: The Echo. • Between: The Weights.**
 
@@ -21,7 +21,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="Lucky Vincent Neofetch Stats" src="dark_mode.svg" />
+  <img alt="Vincent Kihunyu Neofetch Stats" src="dark_mode.svg" />
 </picture>
 
 </div>
@@ -34,7 +34,7 @@
 
 </div>
 
-> I'm **Vincent** — a student in Kenya building in public.  
+> I'm **Vincent Kihunyu** — a student in Kenya building in public.  
 > I don't just learn AI. I build small, working projects, break models to understand them, and share what I learn.  
 > **Building intelligence that echoes back — and proving it with code.**
 
@@ -67,7 +67,7 @@
 </div>
 
 ```python
-class LuckyVincent:
+class VincentKihunyu:
     identity = "The Echo in the Weights"
     base = "Nairobi ↔ Karatina University ↔ Cloud"
     stack = ["Python", "C", "SQL", "Pandas", "PyTorch", "LangChain"]
@@ -77,7 +77,7 @@ class LuckyVincent:
     motto = "Never trust a model that hasn't been questioned."
 
 # 🚀 Status: always building, always learning
-print(LuckyVincent.mission)
+print(VincentKihunyu.mission)
 ```
 
 ---
