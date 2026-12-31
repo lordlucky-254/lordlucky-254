@@ -2,7 +2,7 @@
 
 # lucky vincent — `@lordlucky-254`
 
-### **Front: The Engineer. • Behind: The Echo. • Between: The Weights.**
+### **Front: CS Student. • Behind: The Echo. • Between: The Weights.**
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Data+%2F+AI+Student+%40+Karatina+University;Python+%7C+Machine+Learning+%7C+Defensive+Security;Building+intelligence+that+echoes+back" alt="Typing SVG" />
